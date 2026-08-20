@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+*.log
+data/
+playwright-state/
+.playwright-mcp/
+
+# Ignore JSON files by default (may hold real niche/keyword data) except the
+# example config and files required for the project to build/run.
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!*.example.json
