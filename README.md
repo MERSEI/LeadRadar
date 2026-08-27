@@ -1,5 +1,6 @@
 # LeadRadar
 
+[![CI](https://github.com/MERSEI/LeadRadar/actions/workflows/ci.yml/badge.svg)](https://github.com/MERSEI/LeadRadar/actions/workflows/ci.yml)
 ![Node.js](https://img.shields.io/badge/node-%3E%3D20-339933?logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-deployed-0B0D0E?logo=railway&logoColor=white)
